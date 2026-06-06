@@ -1,0 +1,89 @@
+:root {
+    --bg-dark: #0b0f17;
+    --border-color: rgba(255, 255, 255, 0.06);
+    --text-bright: #f3f4f6;
+    --text-dim: #9ca3af;
+    --base-multiplier: 1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-bright);
+    font-family: 'Inter', sans-serif;
+    padding: 40px;
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Control Panel Header Layout */
+.control-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 60px;
+}
+
+.brand { font-size: 20px; font-weight: 800; letter-spacing: -0.5px; }
+.brand b { color: #8b5cf6; }
+
+.controls-group { display: flex; gap: 12px; }
+
+.control-btn {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-bright);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.control-btn:hover {
+    border-color: #ffffff;
+    background-color: rgba(255,255,255,0.02);
+}
+
+/* Specimen Grid Alignment Sheets */
+.specimen-viewport {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.specimen-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: start;
+    gap: 20px;
+}
+
+.step-lbl {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-top: 8px;
+}
+
+/* Base Typographic Hierarchies Dynamic Scale Scalers */
+h1 { font-size: calc(3.5rem * var(--base-multiplier)); font-weight: 700; letter-spacing: -2px; line-height: 1.1; }
+h2 { font-size: calc(2rem * var(--base-multiplier)); font-weight: 600; letter-spacing: -0.5px; line-height: 1.3; color: #e5e7eb; }
+p { font-size: calc(1rem * var(--base-multiplier)); line-height: 1.7; color: var(--text-dim); max-width: 650px; }
+
+/* Font Family Pairing Toggle Classes */
+.serif-mode-active {
+    font-family: 'Playfair Display', serif;
+}

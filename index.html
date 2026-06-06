@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScale // Typography Pairings Engine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="control-panel">
+            <div class="brand">TS<b>.</b></div>
+            <div class="controls-group">
+                <button id="toggle-font" class="control-btn">Switch to Serif Header</button>
+                <button id="increase-scale" class="control-btn">Enlarge Scale Step</button>
+            </div>
+        </header>
+
+        <main class="specimen-viewport">
+            <div class="specimen-row">
+                <span class="step-lbl">H1 (Display)</span>
+                <h1 class="specimen-text heading-font">The architecture of elegant typography.</h1>
+            </div>
+            <div class="specimen-row">
+                <span class="step-lbl">H2 (Sub-display)</span>
+                <h2 class="specimen-text heading-font">Carefully balanced layout hierarchies dictate user attention maps.</h2>
+            </div>
+            <div class="specimen-row">
+                <span class="step-lbl">Body text</span>
+                <p class="specimen-text body-font">Good design is as little design as possible. Less, but better – because it concentrates on the essential aspects, and the products are not burdened with non-essentials. Back to purity, back to simplicity.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
